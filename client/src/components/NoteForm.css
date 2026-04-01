@@ -1,0 +1,129 @@
+.note-form-container {
+  padding: 2.5rem;
+  border-radius: 24px;
+  max-width: 800px;
+  margin: 0 auto 4rem;
+  border: 1px solid var(--glass-border);
+  box-shadow: 0 20px 50px -15px rgba(31, 38, 135, 0.15);
+}
+
+.form-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.form-icon {
+  background: var(--primary);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px -4px rgba(99, 102, 241, 0.5);
+}
+
+.form-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1.25rem;
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.input-field {
+  padding-left: 3.5rem !important; /* Make room for icon */
+}
+
+.textarea-group {
+  align-items: flex-start;
+}
+
+.textarea-group .input-icon {
+  top: 1rem;
+}
+
+.textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.category-selector {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.category-select {
+  width: 100%;
+  padding: 0.875rem 1rem 0.875rem 3.5rem;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: 12px;
+  color: var(--text);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.category-select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-soft);
+}
+
+.new-category-input {
+  margin-top: 0.5rem;
+  margin-left: 0;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.rotate-45 {
+  transform: rotate(45deg);
+}
+
+@media (max-width: 768px) {
+  .note-form-container {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    width: 100%;
+    border-radius: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+  
+  .btn {
+    width: 100%;
+  }
+}
